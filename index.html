@@ -1,12 +1,31 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <script src="racetrack.js" defer></script>
-    <title>top-down-racer</title>
+<!DOCTYPE html>     <!-- Säger att det är HTML5 -->
+<html lang="sv">    <!-- Startar dokumentet, språk: svenska -->
+<head>              
+    <meta charset="UTF-8">      <!-- Teckenkodning, så å/ä/ö fungerar -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">      <!-- Anpassar sidan till mobilskärmar -->
+    <link rel="stylesheet" href="race.css">     <!-- Kopplar in CSS (utseende) -->
+    <script type="module" src="racetrack.js"></script>      <!-- Laddar JS som modul, körs när sidan laddats -->
+    <title>Document</title>    <!-- Titel på sidan -->
 </head>
 <body>
-    <canvas id="gameCanvas"></canvas>
+    <canvas id="gameCanvas"></canvas>   <!-- Rityta där spelet/banan ritas med JavaScript -->
+
+        <div id="liv"></div>
+    <!-- Visar antalet liv i övre vänstra hörnet -->
+
+    <div id="poang-horn">Poäng: 0</div>
+
+    <div id="dodskarm">
+        <!-- Dödskärmen som visas när spelaren dör, initialt dold -->
+
+        <h1>DU DOG!</h1>
+        <!-- Rubrik på dödskärmen -->
+
+        <p>Poäng: <span id="slutpoang">0</span></p>
+        <!-- Visar slutpoängen på dödskärmen -->
+
+        <button id="spelaIgen">Spela igen</button>
+        <!-- Knapp som laddar om sidan för att spela igen -->
+    </div>
 </body>
 </html>
