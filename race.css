@@ -31,14 +31,30 @@
             font-size: 20px;
         }
         /* Placerar poäng i övre högra hörnet */
-        #dodskarm {
-            display: none;
-            background: #111;
-            padding: 40px;
-            margin: 100px auto;
-            width: 300px;
-            border: 2px solid red;
-        }
+#dodskarm {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(17, 17, 17, 0.92);
+    padding: 40px;
+    width: 300px;
+    border: 2px solid red;
+    border-radius: 10px;
+    text-align: center;
+    z-index: 10;
+}
+
+#dodskarm h1 {
+    color: red;
+    margin-bottom: 15px;
+}
+
+#dodskarm p {
+    font-size: 22px;
+    margin-bottom: 20px;
+}
         /* Stil för dödskärmen, inklusive bakgrundsfärg,
            padding, centrering och kant */
 
